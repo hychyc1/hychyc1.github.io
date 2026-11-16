@@ -74,9 +74,9 @@ Moses Charikar, Alireza Haqi, Jabari Hastings, **Yichen Huang**, Prasanna Ramakr
 {: .publication-list}
 
 ## Selected Publications
-<!-- - **[Collective Tree Exploration with Predictions](https://arxiv.org/abs/2610.16943){: .publication-title-link}**\\
+- **[Collective Tree Exploration with Predictions](https://arxiv.org/abs/2611.17482){: .publication-title-link}**\\
   Romain Cosson, **Yichen Huang**, Michael Mitzenmacher, Ali Vakilian\\
-  ITCS 2027 -->
+  ITCS 2027
 
 - **[Competitive Online Clustering with Movement Cost](https://arxiv.org/abs/2610.22824){: .publication-title-link}**\\
   Christian Coester, **Yichen Huang**, Michael Mitzenmacher\\
