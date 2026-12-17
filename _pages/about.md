@@ -18,7 +18,7 @@ I completed my undergraduate studies during 2020 to 2024 at the University of Ox
 
 <!-- Occasionally, I participate in empirical and experimental research, usually by contributing theoretical guarantees and conceptual framing. -->
 
-I enjoy talking to people with different backgrounds and perspectives. If you are interested in collaborating, or simply want to chat about anything, feel free to reach out at `yichenhuang@g.harvard.edu`.
+I enjoy talking to people with different backgrounds and perspectives. If you are interested in collaborating, or simply want to chat about anything, feel free to reach out at yichenhuang@g.harvard.edu.
 
 <!-- 
 Set Chasing in Random Order
@@ -26,6 +26,12 @@ Sujoy Bhore, Christian Coester, **Yichen Huang**
 
 - **Online Metric Matching with Upgrade Recourse**\\
 Christian Coester, **Yichen Huang**
+
+- **Optimal Competitive Ratios for Online Min-Cost Metric Matching**
+**Yichen Huang**
+
+- **Improved Lower Bound for Online Service with Delay**
+
 
 - **HAI Present Bias**\\
 Yiling Chen, Shi Feng, **Yichen Huang**, Yuqi Pan, Milind Tambe, Sadie Zhao
@@ -39,9 +45,8 @@ Yiling Chen, Shi Feng, **Yichen Huang**, Yuqi Pan, Milind Tambe, Sadie Zhao
 - **[Form vs Information: The Regimes of Data Property Rights](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5484626){: .publication-title-link}**\\
 **Yichen Huang**, Zhen Sun, Xinzhen Xu, Bozhong Zheng
 
-- **[On Weighted $k$-Server, Generalized $k$-Server, and Metrical Service System with Multiple Servers](about.md){: .publication-title-link}**\\
-**Yichen Huang**
-
+- **[Weighted $k$-Server, Generalized $k$-Server, and Metrical Service System with Multiple Servers](about.md){: .publication-title-link}**\\
+Christian Coester, **Yichen Huang**
 
 - **[A Tight FPT Approximation for Capacitated k-Median](about.md){: .publication-title-link}**\\
 Aditya Anand, **Yichen Huang**, Ragesh Jaiswal, Amit Kumar, Euiwoong Lee, Jatin Yadav
@@ -50,6 +55,7 @@ Aditya Anand, **Yichen Huang**, Ragesh Jaiswal, Amit Kumar, Euiwoong Lee, Jatin 
 
 ## Working Papers
 <p class="publication-note">Authors are listed alphabetically unless they are not, in which case (*) denotes equal contribution.</p>
+
 
 - **[The Online k-Taxi Problem Is Competitive on All Metrics](https://arxiv.org/abs/2611.06684){: .publication-title-link}**\\
 Christian Coester, **Yichen Huang**, Tze-Yang Poon
@@ -63,9 +69,6 @@ Christian Coester, **Yichen Huang**, Tze-Yang Poon
 - **[Sublinear Metric Distortion for Matching](https://arxiv.org/abs/2611.05777){: .publication-title-link}**\\
 Moses Charikar, Alireza Haqi, Jabari Hastings, **Yichen Huang**, Prasanna Ramakrishnan
 
-- **[Online Fair Division with Upgrade Recourse](https://arxiv.org/abs/2610.16943){: .publication-title-link}**\\
-**Yichen Huang**, Nicholas Teh
-
 - **[Online Fair Division of Chores with Upgrade Recourse](https://arxiv.org/abs/2611.00432){: .publication-title-link}**\\
 **Yichen Huang**, Nicholas Teh
 
@@ -74,6 +77,10 @@ Moses Charikar, Alireza Haqi, Jabari Hastings, **Yichen Huang**, Prasanna Ramakr
 {: .publication-list}
 
 ## Selected Publications
+- **[Online Fair Division with Upgrade Recourse](https://arxiv.org/abs/2610.16943){: .publication-title-link}**\\
+**Yichen Huang**, Nicholas Teh\\
+ICLR 2027
+
 - **[Collective Tree Exploration with Predictions](https://arxiv.org/abs/2611.17482){: .publication-title-link}**\\
   Romain Cosson, **Yichen Huang**, Michael Mitzenmacher, Ali Vakilian\\
   ITCS 2027
