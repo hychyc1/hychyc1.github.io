@@ -57,6 +57,9 @@ Aditya Anand, **Yichen Huang**, Ragesh Jaiswal, Amit Kumar, Euiwoong Lee, Jatin 
 <p class="publication-note">Authors are listed alphabetically unless they are not, in which case (*) denotes equal contribution.</p>
 
 
+- **[A Competitive Algorithm for Generalized k-Server](https://arxiv.org/abs/2612.40044){: .publication-title-link}**\\
+Andrea Celli, Valerio Cini, Nemanja Draganić, Marek Eliáš, **Yichen Huang**, Paul Lou, Giulio Malavolta, Emmanuela Orsini, Laura Sanità
+
 - **[The Online k-Taxi Problem Is Competitive on All Metrics](https://arxiv.org/abs/2611.06684){: .publication-title-link}**\\
 Christian Coester, **Yichen Huang**, Tze-Yang Poon
 
